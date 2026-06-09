@@ -1,0 +1,128 @@
+Analyzing elearning_kaputama...                                 
+
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/core/theme/app_theme.dart:17:9 • deprecated_member_use
+   info • 'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/core/theme/app_theme.dart:22:9 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/core/widgets/custom_button.dart:58:39 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/admin/admin_screen.dart:197:15 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/admin/admin_screen.dart:239:81 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/admin/admin_screen.dart:367:52 • deprecated_member_use
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/features/admin/admin_screen.dart:395:15 • deprecated_member_use
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/features/admin/user_form_screen.dart:171:48 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/features/admin/user_form_screen.dart:235:11 • deprecated_member_use
+   info • Statements in an if should be enclosed in a block • lib/features/assignment/assignment_screen.dart:115:24 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/assignment/assignment_screen.dart:116:27 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/assignment/assignment_screen.dart:151:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/assignment/assignment_screen.dart:162:68 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/assignment/assignment_screen.dart:162:123 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/assignment/assignment_screen.dart:162:166 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/assignment/assignment_screen.dart:176:78 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/assignment/assignment_screen.dart:181:78 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/assignment/assignment_screen.dart:248:76 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/assignment/assignment_screen.dart:269:41 • prefer_const_constructors
+   info • Don't use 'BuildContext's across async gaps • lib/features/assignment/screens/create_assignment_screen.dart:30:9 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block • lib/features/auth/screens/login_screen.dart:52:28 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/auth/screens/login_screen.dart:53:33 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/auth/screens/login_screen.dart:54:12 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/screens/login_screen.dart:110:78 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/screens/login_screen.dart:125:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/screens/login_screen.dart:139:51 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/auth/screens/login_screen.dart:211:9 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/auth/screens/login_screen.dart:213:18 • prefer_const_constructors
+  error • The method 'register' isn't defined for the type 'AuthProvider' • lib/features/auth/screens/register_screen.dart:52:32 • undefined_method
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/features/auth/screens/register_screen.dart:274:25 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/features/auth/screens/register_screen.dart:320:25 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/features/auth/screens/register_screen.dart:366:25 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_detail_screen.dart:123:32 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_detail_screen.dart:138:79 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_detail_screen.dart:177:77 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_detail_screen.dart:189:165 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_detail_screen.dart:200:165 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_detail_screen.dart:211:165 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_detail_screen.dart:345:68 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_detail_screen.dart:354:66 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/courses/screens/course_detail_screen.dart:366:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/courses/screens/course_detail_screen.dart:370:21 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_detail_screen.dart:475:83 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_list_screen.dart:149:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_list_screen.dart:150:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_list_screen.dart:163:78 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_list_screen.dart:225:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:136:65 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/courses/screens/course_viewers.dart:159:34 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:289:62 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:298:68 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:310:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:327:51 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:344:61 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:368:65 • deprecated_member_use
+   info • Statements in an if should be enclosed in a block • lib/features/courses/screens/course_viewers.dart:376:66 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/courses/screens/course_viewers.dart:377:71 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/courses/screens/course_viewers.dart:378:44 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:420:84 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:426:73 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:615:59 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:630:60 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/courses/screens/course_viewers.dart:675:91 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:708:79 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:798:63 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:807:86 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/courses/screens/course_viewers.dart:822:96 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/courses/screens/course_viewers.dart:844:27 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/home_screen.dart:51:93 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/home_screen.dart:184:40 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/home_screen.dart:186:59 • deprecated_member_use
+   info • Statements in an if should be enclosed in a block • lib/features/dashboard/home_screen.dart:259:28 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/dashboard/home_screen.dart:260:34 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/home_screen.dart:361:91 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/dashboard/home_screen.dart:366:76 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dashboard/home_screen.dart:503:48 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/home_screen.dart:545:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dashboard/home_screen.dart:547:63 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:176:11 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/features/dosen/dosen_screen.dart:176:55 • prefer_const_literals_to_create_immutables
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:177:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:178:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:179:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:180:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:185:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:188:20 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/features/dosen/dosen_screen.dart:188:37 • prefer_const_literals_to_create_immutables
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:189:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:190:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:191:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:197:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:200:20 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/features/dosen/dosen_screen.dart:200:37 • prefer_const_literals_to_create_immutables
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:201:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/dosen/dosen_screen.dart:202:15 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/dosen/dosen_screen.dart:221:79 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/forum/forum_screen.dart:115:84 • deprecated_member_use
+warning • Unused import: '../../core/constants/app_colors.dart' • lib/features/jurusan/jurusan_screen.dart:2:8 • unused_import
+warning • The value of the local variable 'textSecondary' isn't used • lib/features/jurusan/jurusan_screen.dart:14:11 • unused_local_variable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/jurusan/jurusan_screen.dart:50:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/jurusan/jurusan_screen.dart:65:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/jurusan/jurusan_screen.dart:92:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/jurusan/jurusan_screen.dart:161:24 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/jurusan/jurusan_screen.dart:229:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/jurusan/jurusan_screen.dart:307:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/jurusan/jurusan_screen.dart:318:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/jurusan/jurusan_screen.dart:378:22 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/jurusan/jurusan_screen.dart:380:41 • deprecated_member_use
+   info • Statements in a for should be enclosed in a block • lib/features/notification/notification_screen.dart:21:32 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/notification/notification_screen.dart:42:70 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/notification/notification_screen.dart:145:80 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/notification/notification_screen.dart:154:103 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/profile/profile_screen.dart:95:70 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/profile/profile_screen.dart:104:68 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/profile/profile_screen.dart:163:74 • deprecated_member_use
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/features/profile/profile_screen.dart:230:15 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/profile/profile_screen.dart:250:89 • deprecated_member_use
+warning • The value of the local variable 'border' isn't used • lib/features/profile/profile_screen.dart:318:11 • unused_local_variable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/profile/profile_screen.dart:356:22 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/profile/profile_screen.dart:358:41 • deprecated_member_use
+warning • The value of the local variable 'textSecondary' isn't used • lib/features/profile/profile_screen.dart:385:11 • unused_local_variable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/profile/profile_screen.dart:432:54 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/features/profile/profile_screen.dart:510:35 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/features/profile/profile_screen.dart:511:42 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/schedule/schedule_screen.dart:130:76 • deprecated_member_use
+
